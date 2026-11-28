@@ -34,15 +34,33 @@ main {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    align-items: center;
-    gap: 4rem;
-    padding: 3rem 1rem;
+    align-items: stretch;
+    gap: 15rem;
+    width: min(100%, 1000px);
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
 }
 
 main > div {
     flex: 1 1 0;
-    max-width: 420px;
     min-width: 0;
+}
+
+.content-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    border: 1px solid #3b3550;
+    border-radius: 12px;
+}
+
+.form-panel {
+    background: #161321;
+}
+
+.image-panel {
+    background: #211a31;
 }
 
 section:empty,
@@ -55,10 +73,21 @@ section {
     min-width: 0;
 }
 
+.form {
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.imagen {
+    display: flex;
+    justify-content: center;
+}
+
 img {
     display: block;
     width: 100%;
     height: auto;
+    border-radius: 8px;
 }
 
 /* Formulario */
@@ -148,11 +177,15 @@ footer {
 @media (max-width: 800px) {
     main {
         flex-direction: column;
-        gap: 2rem;
+        gap: 15rem;
     }
 
     main > div {
         flex: none;
         width: 100%;
+    }
+
+    .content-panel {
+        padding: 1.5rem;
     }
 }
